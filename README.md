@@ -6,7 +6,7 @@ This project analyzes product interaction events from the SIGIR eCom 2021 Data C
 
 - [`sql_queries/funnel_starts_from_details.sql`](sql_queries/funnel_starts_from_details.sql) prepares Sankey links for product detail views, add-to-cart actions, and their recorded outcomes.
 - [`sql_queries/funnel_starts_from_add.sql`](sql_queries/funnel_starts_from_add.sql) summarizes the add-to-cart-to-purchase funnel without requiring a detail view.
-- `datasets/` contains local aggregate query outputs used to describe the results. The folder is ignored by Git and should not be committed.
+- Interactive dashboard: [View Purchase Funnels on Tableau Public](https://public.tableau.com/views/purchase_funnels/PurchaseFunnels)
 
 The queries use the BigQuery table `purchase-funnel-project.coveo_raw.browsing_train`. Adjust the table reference if using a different project or dataset.
 
@@ -38,12 +38,6 @@ A pair qualifies when an add-to-cart event is followed by a purchase event for t
 - **55,850** had a later purchase (**19.4%**).
 
 The two funnels use the same session-product grain but different entry criteria, so their totals are not directly comparable as a simple before-and-after split. “No recorded outcome” means no later purchase or remove event was found in the analyzed data; it does not establish why the path ended.
-
-## Tableau
-
-Interactive dashboard: [View Purchase Funnels on Tableau Public](https://public.tableau.com/views/purchase_funnels/PurchaseFunnels)
-
-Use the default query output fields `source`, `target`, and `session_product_pairs` to configure the Sankey source, target, and link size. Use the alternative query output for the two-stage Add to cart → Purchase funnel.
 
 ## Data use and attribution
 
