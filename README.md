@@ -6,7 +6,7 @@ This project analyzes product interaction events from the SIGIR eCom 2021 Data C
 
 - [`sql_queries/funnel_starts_from_details.sql`](sql_queries/funnel_starts_from_details.sql) prepares Sankey links for product detail views, add-to-cart actions, and their recorded outcomes.
 - [`sql_queries/funnel_starts_from_add.sql`](sql_queries/funnel_starts_from_add.sql) summarizes the add-to-cart-to-purchase funnel without requiring a detail view.
-- Interactive dashboard: [View Purchase Funnels on Tableau Public](https://public.tableau.com/views/purchase_funnels/PurchaseFunnels)
+- Interactive dashboard: [View Purchase Funnels on Tableau Public](https://public.tableau.com/app/profile/eduard.kovalskyy/viz/PurchaseFunnels/PurchaseFunnels)
 
 The queries use the BigQuery table `purchase-funnel-project.coveo_raw.browsing_train`. Adjust the table reference if using a different project or dataset.
 
