@@ -41,6 +41,6 @@ The two funnels use the same session-product grain but different entry criteria,
 
 ## Data use and attribution
 
-The raw dataset is stored privately in BigQuery and is not included in this repository. Do not publish the dataset, copies, extracts, rows, or other data contents. The local Tableau packaged workbook may contain embedded extracts and is ignored by Git; check the dataset LICENSE before sharing it or other derived outputs.
+The raw dataset is stored privately in BigQuery and is not included in this repository due to Licence requirements. 
 
 **Data source:** SIGIR eCom 2021 Data Challenge dataset, provided by Coveo. Used for non-commercial research and educational purposes under Coveo’s Terms & Conditions. The dataset is not included in this repository. Coveo does not endorse this project.
