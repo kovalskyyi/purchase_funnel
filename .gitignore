@@ -1,0 +1,20 @@
+# Keep the Coveo dataset and local data extracts out of Git.
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.jsonl
+*.hyper
+*.twbx
+
+# Local credentials and environment settings.
+.env
+.env.*
+!.env.example
+*service-account*.json
+*service_account*.json
+
+# Local operating-system files.
+.DS_Store
+Thumbs.db
